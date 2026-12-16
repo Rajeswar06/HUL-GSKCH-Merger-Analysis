@@ -2,7 +2,7 @@
 
 **Historical M&A case study | Indian FMCG and nutrition sector | 2018–2022**
 
-A financial modelling and transaction research project examining Hindustan Unilever Limited's merger with GlaxoSmithKline Consumer Healthcare Limited in India. The analysis evaluates the transaction from three perspectives: strategic rationale, earnings accretion and economic value creation.
+This project examines Hindustan Unilever Limited's merger with GlaxoSmithKline Consumer Healthcare Limited in India, focusing on the acquisition valuation, impact on EPS and post-merger operating performance. The main objective is to assess whether the strategic and financial benefits justify the price paid.
 
 ## Transaction snapshot
 
@@ -22,6 +22,8 @@ The announcement valuation and acquisition-date accounting consideration are dis
 
 ## Financial model
 
+[View the Excel workbook](./HUL-GSKCH%20Merger%20Analysis.xlsx)
+
 The Excel workbook contains 17 linked worksheets, six charts, scenario analyses, source references and reconciliation checks. Monetary figures are in INR crore unless stated otherwise.
 
 | Analytical stage | Workbook sections |
@@ -33,7 +35,7 @@ The Excel workbook contains 17 linked worksheets, six charts, scenario analyses,
 | Integration economics | Synergies, sensitivities, adjusted accretion |
 | Post-merger review | Actual operating performance, economic value creation, executive summary |
 
-Start with **00_Index** and **16_Executive_Summary** for the principal findings, then follow the detailed schedules.
+The index outlines the model structure, and the executive summary consolidates the principal findings.
 
 ## Key findings
 
@@ -96,6 +98,3 @@ The analysis draws on HUL and GSKCH historical annual reports, interim financial
 
 The standalone forecast is based on historical information; the adjusted EPS model combines that forecast with subsequent acquisition accounting for retrospective illustration. Precedent comparability, eligible cash balances, marginal taxation, incremental depreciation, cash yields and integration costs involve estimation. Separate acquired-business FCFF is not disclosed sufficiently to verify actual economic returns. The project is historical research, not investment advice.
 
-## Workbook
-
-The final workbook is named `HUL-GSKCH Merger Analysis.xlsx`. The Excel file is pending upload to this repository.
