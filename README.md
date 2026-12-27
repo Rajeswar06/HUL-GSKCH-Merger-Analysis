@@ -3,13 +3,17 @@
 **Share exchange valuation · EPS accretion and dilution · Purchase price allocation · Economic return analysis**  
 Gavidi Rajeswar · IIT Kharagpur · Historical case study, 2018–2022
 
-[Download the Excel model](https://github.com/Rajeswar06/HUL-GSKCH-Merger-Analysis/raw/main/HUL-GSKCH%20Merger%20Analysis.xlsx) · [View the workbook on GitHub](./HUL-GSKCH%20Merger%20Analysis.xlsx)
+[Download the Excel model](https://github.com/Rajeswar06/HUL-GSKCH-Merger-Analysis/raw/main/HUL-GSKCH%20Merger%20Analysis.xlsx) · [Open the one-page EPS dashboard](./HUL-GSKCH-EPS-Dashboard.pdf)
 
 ## Did stronger earnings justify the price HUL paid?
 
 I reconstructed Hindustan Unilever Limited’s merger with GlaxoSmithKline Consumer Healthcare Limited in India. I used announcement-period financials to estimate the earnings impact, then examined the acquisition accounting and reported results after completion.
 
 **The model supports an earnings benefit. Whether HUL earned enough on its investment remains an open question.** Adjusted recurring earnings per share (EPS) rise 4.34% in the base case. The acquired business delivered a 29.59% EBIT margin in FY2021, but its estimated first-year after-tax operating profit was only 2.32% of the net investment.
+
+[![EPS dashboard comparing standalone HUL earnings with the conservative, base and optimistic merger scenarios](eps-dashboard.png)](HUL-GSKCH-EPS-Dashboard.pdf)
+
+After one-time costs, base-case EPS rises from **₹29.50 to ₹30.16**. Combined net profit could fall by another **₹154.66 crore** before EPS drops below HUL’s standalone forecast. That cushion narrows to ₹65.31 crore in the conservative case.
 
 | Transaction milestone | Terms and valuation |
 | --- | --- |
@@ -86,12 +90,13 @@ I used two separate tests to keep announcement assumptions and completion econom
 
 Estimated FY2021 after-tax operating profit was ₹913 crore. Calculating actual free cash flow would also require acquired-business reinvestment and working capital data. The disclosures do not isolate those amounts sufficiently to establish a realised acquisition return.
 
-## Explore the 17-sheet workbook
+## Explore the 18-sheet workbook
 
-Start with **16_Executive_Summary** for the findings or **00_Index** to follow the calculations. Amounts are in ₹ crore unless stated otherwise.
+Start with **EPS Dashboard** for the three scenarios and the break-even test. The dashboard updates with the assumptions in the workbook. The PDF shows the original cases. Amounts are in ₹ crore unless stated otherwise.
 
 | Worksheets | What to review |
 | --- | --- |
+| EPS Dashboard | First-year EPS, recurring earnings, full synergies and the profit needed to avoid dilution |
 | 00–02 | Index, source register, transaction structure and dates |
 | 03–05 | Historical financials for both companies and pre-deal LTM calculations |
 | 06–08 | Exchange ratio, transaction multiples and precedent comparisons |
